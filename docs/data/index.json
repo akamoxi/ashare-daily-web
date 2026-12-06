@@ -1,0 +1,36 @@
+{
+  "schema": "ashare.index.v1",
+  "latest": {
+    "trade_date": "2026-12-04",
+    "generated_at": "2026-12-04T20:31:06.726671+08:00",
+    "phase": "evening",
+    "run_id": "20261204T203001-69be3e05",
+    "key": "reports/2026-12-04/20261204T203001-69be3e05-evening.json.gz",
+    "sha256": "253e9996cb0995fe2db839f629a0a3a1f722bd2e884d2cd0f088f532b63edfe6",
+    "stocks": 5581,
+    "events": 4304
+  },
+  "reports": [
+    {
+      "trade_date": "2026-12-04",
+      "generated_at": "2026-12-04T20:31:06.726671+08:00",
+      "phase": "evening",
+      "run_id": "20261204T203001-69be3e05",
+      "key": "reports/2026-12-04/20261204T203001-69be3e05-evening.json.gz",
+      "sha256": "253e9996cb0995fe2db839f629a0a3a1f722bd2e884d2cd0f088f532b63edfe6",
+      "stocks": 5581,
+      "events": 4304
+    },
+    {
+      "trade_date": "2026-12-03",
+      "generated_at": "2026-12-04T18:29:54.597971+08:00",
+      "phase": "manual",
+      "run_id": "20261204T182934-a7f507cc",
+      "key": "reports/2026-12-03/20261204T182934-a7f507cc-manual.json.gz",
+      "sha256": "b0391cd3504c36a609967d233e3d17b77069bdf7e0442c53f557a7206ce43130",
+      "stocks": 5581,
+      "events": 6528
+    }
+  ],
+  "hosting": "github_pages"
+}

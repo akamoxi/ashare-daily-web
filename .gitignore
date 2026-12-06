@@ -1,0 +1,4 @@
+.env*
+*.dpapi
+*.log
+__pycache__/
