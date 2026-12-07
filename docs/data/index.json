@@ -2,15 +2,25 @@
   "schema": "ashare.index.v1",
   "latest": {
     "trade_date": "2026-12-04",
-    "generated_at": "2026-12-04T20:31:06.726671+08:00",
-    "phase": "evening",
-    "run_id": "20261204T203001-69be3e05",
-    "key": "reports/2026-12-04/20261204T203001-69be3e05-evening.json.gz",
-    "sha256": "253e9996cb0995fe2db839f629a0a3a1f722bd2e884d2cd0f088f532b63edfe6",
+    "generated_at": "2026-12-07T16:48:40.745459+08:00",
+    "phase": "close",
+    "run_id": "20261207T164808-9de3a95a",
+    "key": "reports/2026-12-04/20261207T164808-9de3a95a-close.json.gz",
+    "sha256": "5394c87e564fa38e259122e8e22f99fecf0a370295d0e70d12d68a8453243051",
     "stocks": 5581,
-    "events": 4304
+    "events": 7009
   },
   "reports": [
+    {
+      "trade_date": "2026-12-04",
+      "generated_at": "2026-12-07T16:48:40.745459+08:00",
+      "phase": "close",
+      "run_id": "20261207T164808-9de3a95a",
+      "key": "reports/2026-12-04/20261207T164808-9de3a95a-close.json.gz",
+      "sha256": "5394c87e564fa38e259122e8e22f99fecf0a370295d0e70d12d68a8453243051",
+      "stocks": 5581,
+      "events": 7009
+    },
     {
       "trade_date": "2026-12-04",
       "generated_at": "2026-12-04T20:31:06.726671+08:00",
